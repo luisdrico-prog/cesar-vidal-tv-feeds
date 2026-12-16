@@ -5,7 +5,7 @@
 <link>https://cesarvidal.tv</link>
 <description>Metadatos y enlaces de César Vidal TV. Requiere suscripción para reproducir contenido Premium.</description>
 <language>es-es</language>
-<lastBuildDate>Tue, 15 Dec 2026 14:27:58 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 08:51:17 +0000</lastBuildDate>
 <item>
 <title><![CDATA[Tantura]]></title>
 <link>https://cesarvidal.tv/programs/tantura</link>
@@ -21,6 +21,14 @@
 <pubDate>Mon, 15 Jan 2024 12:00:00 +0000</pubDate>
 <category><![CDATA[Documentales]]></category>
 <description><![CDATA[27 Minutos]]></description>
+</item>
+<item>
+<title><![CDATA[Yerma 2030 "la España vaciLada"]]></title>
+<link>https://cesarvidal.tv/programs/yerma-2030-la-espana-vacilada</link>
+<guid isPermaLink="false">Documentales:https://cesarvidal.tv/programs/yerma-2030-la-espana-vacilada</guid>
+<pubDate>Fri, 06 Oct 2023 12:00:00 +0000</pubDate>
+<category><![CDATA[Documentales]]></category>
+<description><![CDATA[Yerma 2030 "la España vaciLada"]]></description>
 </item>
 <item>
 <title><![CDATA[Toda la verdad sobre Ucrania y Rusia en 67 minutos: BUSCAR, ENCONTRAR, CONTAR]]></title>
@@ -45,14 +53,6 @@
 <pubDate>Sat, 29 Jan 2022 12:00:00 +0000</pubDate>
 <category><![CDATA[Documentales]]></category>
 <description><![CDATA[Hechos Probados: el documental de Hacienda]]></description>
-</item>
-<item>
-<title><![CDATA[Yerma 2030 "la España vaciLada"]]></title>
-<link>https://cesarvidal.tv/programs/yerma-2030-la-espana-vacilada</link>
-<guid isPermaLink="false">Documentales:https://cesarvidal.tv/programs/yerma-2030-la-espana-vacilada</guid>
-<pubDate>Thu, 01 Jan 1970 00:00:00 +0000</pubDate>
-<category><![CDATA[Documentales]]></category>
-<description><![CDATA[Yerma 2030 "la España vaciLada"]]></description>
 </item>
 <item>
 <title><![CDATA[Ucrania en llamas]]></title>
