@@ -5,7 +5,7 @@
 <link>https://cesarvidal.tv</link>
 <description>Metadatos y enlaces de César Vidal TV. Requiere suscripción para reproducir contenido Premium.</description>
 <language>es-es</language>
-<lastBuildDate>Tue, 22 Dec 2026 01:02:00 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 14:40:01 +0000</lastBuildDate>
 <item>
 <title><![CDATA[Tantura]]></title>
 <link>https://cesarvidal.tv/programs/tantura</link>
@@ -21,6 +21,14 @@
 <pubDate>Mon, 15 Jan 2024 12:00:00 +0000</pubDate>
 <category><![CDATA[Documentales]]></category>
 <description><![CDATA[27 Minutos]]></description>
+</item>
+<item>
+<title><![CDATA[Documental: Almas Muertas]]></title>
+<link>https://cesarvidal.tv/programs/documental-almas-muertas</link>
+<guid isPermaLink="false">Documentales:https://cesarvidal.tv/programs/documental-almas-muertas</guid>
+<pubDate>Tue, 14 Feb 2023 12:00:00 +0000</pubDate>
+<category><![CDATA[Documentales]]></category>
+<description><![CDATA[Documental: Almas Muertas]]></description>
 </item>
 <item>
 <title><![CDATA[Toda la verdad sobre Ucrania y Rusia en 67 minutos: BUSCAR, ENCONTRAR, CONTAR]]></title>
@@ -77,14 +85,6 @@
 <pubDate>Thu, 01 Jan 1970 00:00:00 +0000</pubDate>
 <category><![CDATA[Documentales]]></category>
 <description><![CDATA[La palabra "fraude" se ha convertido en un mantra que recorre el relato político sobre nuestras obligaciones tributarias, una narrativa que contempla al ciudadano como...]]></description>
-</item>
-<item>
-<title><![CDATA[Documental: Almas Muertas]]></title>
-<link>https://cesarvidal.tv/programs/documental-almas-muertas</link>
-<guid isPermaLink="false">Documentales:https://cesarvidal.tv/programs/documental-almas-muertas</guid>
-<pubDate>Thu, 01 Jan 1970 00:00:00 +0000</pubDate>
-<category><![CDATA[Documentales]]></category>
-<description><![CDATA[Documental: Almas Muertas]]></description>
 </item>
 <item>
 <title><![CDATA[Canarias, La demolición controlada del paraíso]]></title>
