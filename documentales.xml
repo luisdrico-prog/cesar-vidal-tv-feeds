@@ -5,30 +5,14 @@
 <link>https://cesarvidal.tv</link>
 <description>Metadatos y enlaces de César Vidal TV. Requiere suscripción para reproducir contenido Premium.</description>
 <language>es-es</language>
-<lastBuildDate>Tue, 22 Dec 2026 14:40:01 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 23:35:08 +0000</lastBuildDate>
 <item>
-<title><![CDATA[Tantura]]></title>
-<link>https://cesarvidal.tv/programs/tantura</link>
-<guid isPermaLink="false">Documentales:https://cesarvidal.tv/programs/tantura</guid>
-<pubDate>Wed, 23 Apr 2025 12:00:00 +0000</pubDate>
-<category><![CDATA[Documentales]]></category>
-<description><![CDATA[Tantura: la historia de una aldea borrada en 1948. La Nakba, el tabú que Israel no quiere afrontar.]]></description>
-</item>
-<item>
-<title><![CDATA[27 Minutos]]></title>
+<title><![CDATA[27 minutos]]></title>
 <link>https://cesarvidal.tv/programs/27-minutos-video</link>
 <guid isPermaLink="false">Documentales:https://cesarvidal.tv/programs/27-minutos-video</guid>
 <pubDate>Mon, 15 Jan 2024 12:00:00 +0000</pubDate>
 <category><![CDATA[Documentales]]></category>
 <description><![CDATA[27 Minutos]]></description>
-</item>
-<item>
-<title><![CDATA[Documental: Almas Muertas]]></title>
-<link>https://cesarvidal.tv/programs/documental-almas-muertas</link>
-<guid isPermaLink="false">Documentales:https://cesarvidal.tv/programs/documental-almas-muertas</guid>
-<pubDate>Tue, 14 Feb 2023 12:00:00 +0000</pubDate>
-<category><![CDATA[Documentales]]></category>
-<description><![CDATA[Documental: Almas Muertas]]></description>
 </item>
 <item>
 <title><![CDATA[Toda la verdad sobre Ucrania y Rusia en 67 minutos: BUSCAR, ENCONTRAR, CONTAR]]></title>
@@ -47,14 +31,6 @@
 <description><![CDATA[Españoles y portugueses llevan siglos pescando en las duras aguas del Atlántico Norte, en los Grandes Bancos de Terranova, uno de los caladeros más extremos del mundo.]]></description>
 </item>
 <item>
-<title><![CDATA[Hechos Probados: el documental de Hacienda]]></title>
-<link>https://cesarvidal.tv/programs/hechos-probados-el-documental-de-hacienda</link>
-<guid isPermaLink="false">Documentales:https://cesarvidal.tv/programs/hechos-probados-el-documental-de-hacienda</guid>
-<pubDate>Sat, 29 Jan 2022 12:00:00 +0000</pubDate>
-<category><![CDATA[Documentales]]></category>
-<description><![CDATA[Hechos Probados: el documental de Hacienda]]></description>
-</item>
-<item>
 <title><![CDATA[Yerma 2030 "la España vaciLada"]]></title>
 <link>https://cesarvidal.tv/programs/yerma-2030-la-espana-vacilada</link>
 <guid isPermaLink="false">Documentales:https://cesarvidal.tv/programs/yerma-2030-la-espana-vacilada</guid>
@@ -71,6 +47,14 @@
 <description><![CDATA[En el mundo moderno de fronteras borrosas, cualquier acontecimiento que sucede en un lugar afecta inevitablemente al conjunto de la aldea global.]]></description>
 </item>
 <item>
+<title><![CDATA[Tantura]]></title>
+<link>https://cesarvidal.tv/programs/tantura</link>
+<guid isPermaLink="false">Documentales:https://cesarvidal.tv/programs/tantura</guid>
+<pubDate>Thu, 01 Jan 1970 00:00:00 +0000</pubDate>
+<category><![CDATA[Documentales]]></category>
+<description><![CDATA[Tantura: la historia de una aldea borrada en 1948. La Nakba, el tabú que Israel no quiere afrontar.]]></description>
+</item>
+<item>
 <title><![CDATA[Revelando a Ucrania]]></title>
 <link>https://cesarvidal.tv/programs/revelando-a-ucrania</link>
 <guid isPermaLink="false">Documentales:https://cesarvidal.tv/programs/revelando-a-ucrania</guid>
@@ -79,12 +63,28 @@
 <description><![CDATA[Durante los últimos cinco años, Ucrania ha ocupado innumerables titulares en prensa y televisión. Pero, ¿qué ha cambiado realmente en la vida de los ucranianos?]]></description>
 </item>
 <item>
+<title><![CDATA[Hechos Probados: el documental de Hacienda]]></title>
+<link>https://cesarvidal.tv/programs/hechos-probados-el-documental-de-hacienda</link>
+<guid isPermaLink="false">Documentales:https://cesarvidal.tv/programs/hechos-probados-el-documental-de-hacienda</guid>
+<pubDate>Thu, 01 Jan 1970 00:00:00 +0000</pubDate>
+<category><![CDATA[Documentales]]></category>
+<description><![CDATA[Hechos Probados: el documental de Hacienda]]></description>
+</item>
+<item>
 <title><![CDATA[Hechos Probados (II): El Juego del Fraude]]></title>
 <link>https://cesarvidal.tv/programs/el-juego-del-fraude</link>
 <guid isPermaLink="false">Documentales:https://cesarvidal.tv/programs/el-juego-del-fraude</guid>
 <pubDate>Thu, 01 Jan 1970 00:00:00 +0000</pubDate>
 <category><![CDATA[Documentales]]></category>
 <description><![CDATA[La palabra "fraude" se ha convertido en un mantra que recorre el relato político sobre nuestras obligaciones tributarias, una narrativa que contempla al ciudadano como...]]></description>
+</item>
+<item>
+<title><![CDATA[Documental: Almas Muertas]]></title>
+<link>https://cesarvidal.tv/programs/documental-almas-muertas</link>
+<guid isPermaLink="false">Documentales:https://cesarvidal.tv/programs/documental-almas-muertas</guid>
+<pubDate>Thu, 01 Jan 1970 00:00:00 +0000</pubDate>
+<category><![CDATA[Documentales]]></category>
+<description><![CDATA[Documental: Almas Muertas]]></description>
 </item>
 <item>
 <title><![CDATA[Canarias, La demolición controlada del paraíso]]></title>
